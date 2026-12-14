@@ -1,0 +1,29 @@
+﻿Paper Scanner v1.0.0 — Windows Installation Guide (Windows 8 / 8.1 / 10 / 11)
+==============================================================================
+
+1. EXTRACT THE ZIP ARCHIVE
+   - Right-click PaperScanner-v1.0.0-Windows-Installer.zip -> Extract All...
+
+2. (OPTIONAL) VERIFY INTEGRITY WITH SHA-256
+   - Open PowerShell inside the extracted folder and run:
+       Get-FileHash .\PaperScanner-Setup-1.0.0.exe -Algorithm SHA256
+   - Confirm the hash matches SHA256SUMS.txt (and the official GitHub Release page).
+
+3. RUN THE INSTALLER
+   - Double-click PaperScanner-Setup-1.0.0.exe.
+   - Choose install mode:
+       * "Install for me only" (recommended, does not require Administrator rights)
+       * "Install for all users" (installs to Program Files; requires Administrator)
+   - Choose ANY installation folder you want on your PC (e.g. C:\Users\<You>\Programs\Paper Scanner or D:\Apps\Paper Scanner).
+   - Optionally check "Create a desktop shortcut", then click Install -> Finish.
+
+4. NOTE ABOUT WINDOWS SMARTSCREEN (Windows 8 / 10 / 11)
+   - Because this is an independent open-source v1.0.0 release without a commercial EV Code Signing certificate,
+     Microsoft Defender SmartScreen may display "Windows protected your PC" on first download.
+   - To proceed safely after verifying the SHA-256 hash:
+       Click "More info" -> "Run anyway".
+   - Full source code and reproducible build scripts are publicly available at:
+     https://github.com/Kuda-Gara25/paper-scanner
+
+5. UNINSTALLING
+   - Open Windows Settings -> Apps -> Installed Apps -> Paper Scanner -> Uninstall.
